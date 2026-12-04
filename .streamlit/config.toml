@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#1687C9"
+backgroundColor = "#F5F9FC"
+secondaryBackgroundColor = "#E8F2F8"
+textColor = "#172B3A"
+font = "Poppins"
