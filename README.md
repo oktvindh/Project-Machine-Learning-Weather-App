@@ -4,7 +4,7 @@ Aplikasi web interaktif berbasis **Streamlit** untuk memprediksi kemungkinan huj
 
 ## 🔗 Tautan Aplikasi
 
-- **Live Demo (Streamlit Community Cloud):** `https://project-machine-learning-weather-app-qz7n4ftcds9hv3bwfrqron.streamlit.app/`
+- **Live Demo (Streamlit Community Cloud):** `https://project-machine-learning-weather-app.streamlit.app/`
 - **Repositori GitHub:** `https://github.com/oktvindh/Project-Machine-Learing-Weather-App`
 
 ---
